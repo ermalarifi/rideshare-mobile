@@ -1,0 +1,15 @@
+{
+  "week": 9,
+  "exercise": "Udhëtimet e preferuara",
+  "repo": "https://github.com/edonishasani171-eng/rideshare-mobile",
+  "testPage": "/java-09-test",
+  "component": "components/Favorit.tsx",
+  "report": "java-09.md",
+  "features": [
+    "Shtimi i favorit nga Arta për udhëtimin e Dritonit",
+    "Server Action dhe persistim në tabellën favorit në Neon",
+    "ON CONFLICT për të garantuar një favorit për çiftin përdorues-udhëtim",
+    "Fshirja e statusit të suksesshëm dhe mesazhit pas ruajtjes"
+  ],
+  "notes": "Testi lokal përdor të dhëna fiktive dhe një handler lokal; persistimi real ndërkohësohet me serverin dhe Neon-in."
+}

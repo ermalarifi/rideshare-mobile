@@ -1,0 +1,15 @@
+{
+  "week": 11,
+  "exercise": "Përgjigjja bëhet njoftim",
+  "repo": "https://github.com/edonishasani171-eng/rideshare-mobile",
+  "testPage": "/java-11-test",
+  "component": "components/Notifikatë.tsx",
+  "report": "java-11.md",
+  "features": [
+    "Kriimi i njoftimit pas përgjigjes së shoferit",
+    "Shkrimi si të lexuar për të gjithë marrës",
+    "Numër i palexuar dhe lista e notifikatave",
+    "Toast-i vetëm një herë për ID të ri"
+  ],
+  "notes": "Testi lokal përdor të dhëna fiktive; persistimi real ndërkohësohet me serverin dhe Neon-in."
+}

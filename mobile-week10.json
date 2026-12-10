@@ -1,0 +1,15 @@
+{
+  "week": 10,
+  "exercise": "Dy ekrane, një gjendje",
+  "repo": "https://github.com/edonishasani171-eng/rideshare-mobile",
+  "testPage": "/java-10-test",
+  "component": "components/Kerkesa.tsx",
+  "report": "java-10.md",
+  "features": [
+    "Kërkesë reale nga udhëtari për udhëtimin e shoferit",
+    "Kërkesat në databazë me statusin në pritje",
+    "Pranimi nga shoferi me aktualizimin e numrit të vendeve",
+    "Leximi i përndjeshmë i kërkesave për shoferin"
+  ],
+  "notes": "Testi lokal përdor të dhëna fiktive dhe handlerë lokale; persistimi real ndërkohësohet me serverin dhe Neon-in."
+}

@@ -1,0 +1,15 @@
+{
+  "week": 8,
+  "exercise": "Vendtakimi në RideShare",
+  "repo": "https://github.com/edonishasani171-eng/rideshare-mobile",
+  "testPage": "/java-08-test",
+  "component": "components/Vendtakimi.tsx",
+  "report": "java-08.md",
+  "features": [
+    "Fushë manuale me trim() dhe konfirmim",
+    "Konfirmimi mbetet deri në klikimin tjetër",
+    "Lexim i vendndodhjes vetëm pas klikimit",
+    "Sjellje për lejen e pranuar, refuzuar, pa rezultat dhe pa mbështetje"
+  ],
+  "notes": "Të dhënat në faqen e provës janë fiktive. Asnjë koordinatë, adresë ose sekret nuk është përfshirë. Vendtakimi ruhet vetëm në gjendjen lokale të komponentit; dërgimi te shoferi mbetet hap i ardhshëm."
+}
